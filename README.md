@@ -15,6 +15,10 @@ The voting system includes:
 - Display poll results with vote counts
 - Handle invalid options and empty inputs
 
+## Preview
+
+![Markdown Converter Screenshot](screenshots/voting_system_output.png)
+
 ## Technologies Used
 
 - JavaScript (ES6)
